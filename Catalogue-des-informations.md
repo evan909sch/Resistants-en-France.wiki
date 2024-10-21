@@ -13,7 +13,7 @@
 
 **Fonction**
 
-date d'entrée dans la Résistance
-type d'activité
-date de fin
+* date d'entrée dans la Résistance
+* type d'activité
+* date de fin
 
