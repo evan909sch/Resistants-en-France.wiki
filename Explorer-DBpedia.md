@@ -1,6 +1,11 @@
+**Liste des Résistants**
+
 PREFIX dbr: <http://dbpedia.org/resource/>
+
 PREFIX dbp: <http://dbpedia.org/property/>
+
 PREFIX dbo: <http://dbpedia.org/ontology/>
+
 
 SELECT DISTINCT ?person
 WHERE { 
