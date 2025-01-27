@@ -39,6 +39,54 @@ Les dates de décès de chaque résistants (par ordre croissant) et le lieu
   ?person dbo:wikiPageWikiLink dbr:Category:French_Resistance_members. 
   ?person a dbo:Person.
   ?person dbo:deathPlace ?deathPlace.
+  ?person dbo:deathDate ?deathDate.
   }
   ORDER BY ASC(?deathDate)
+
+
+
+Les résistants ayant eu une carrière militaire avant, pendant ou après la Seconde Guerre mondiale
+
+
+
+  PREFIX dbr: <http://dbpedia.org/resource/>
+  PREFIX dbo: <http://dbpedia.org/ontology/>
+  SELECT DISTINCT ?person ?militaryBranch
+  WHERE { 
+  ?person dbo:wikiPageWikiLink dbr:Category:French_Resistance_members.
+  ?person a dbo:Person.
+  ?person dbo:militaryBranch ?militaryBranch.
+  FILTER (?person != dbr:Vasyl_Meleshko)
+  }
+
+
+
+Les mineurs qui sont entrés dans la Résistance
+
+
+
+  PREFIX dbr: <http://dbpedia.org/resource/>
+  PREFIX dbo: <http://dbpedia.org/ontology/>
+  SELECT DISTINCT ?person ?birthDate
+  WHERE {
+  ?person dbo:wikiPageWikiLink dbr:Category:French_Resistance_members.
+  ?person a dbo:Person.
+  ?person dbo:birthDate ?birthDate.
+  FILTER(YEAR(?birthDate) >= 1927)
+  }
+
+
+
+Les résistants membres du PCF (Parti Communiste français)
+
+
+
+  PREFIX dbr: <http://dbpedia.org/resource/>
+  PREFIX dbo: <http://dbpedia.org/ontology/>
+  SELECT DISTINCT ?person
+  WHERE { 
+  ?person dbo:wikiPageWikiLink dbr:Category:French_Resistance_members. 
+  ?person a dbo:Person.
+  ?person dbo:party dbr:French_Communist_Party.
+  }
 
