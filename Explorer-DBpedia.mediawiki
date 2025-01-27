@@ -25,3 +25,20 @@ Les différentes occupations des résistants avant la Seconde Guerre mondiale
   ?person a dbo:Person.
   ?person dbo:occupation ?occupation.
   }
+
+
+
+Les dates de décès de chaque résistants (par ordre croissant) et le lieu
+
+
+
+  PREFIX dbr: <http://dbpedia.org/resource/>
+  PREFIX dbo: <http://dbpedia.org/ontology/>
+  SELECT DISTINCT ?person ?deathPlace ?deathDate
+  WHERE { 
+  ?person dbo:wikiPageWikiLink dbr:Category:French_Resistance_members. 
+  ?person a dbo:Person.
+  ?person dbo:deathPlace ?deathPlace.
+  }
+  ORDER BY ASC(?deathDate)
+
