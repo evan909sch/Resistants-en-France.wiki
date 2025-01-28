@@ -13,3 +13,39 @@
 * nom
 * définition
 
+
+**Idéologie politique**
+
+* nom
+* idéologie (marxiste, communiste, socialiste, etc.)
+
+
+**Appartenance à une branche militaire**
+
+* nom
+* branche (armée française, service de renseignement, etc.)
+* grade
+* date d'entrée en service
+
+
+**Récompenses militaires**
+
+* nom
+* type de récompense
+
+
+**Résistance juive (en France)**
+
+* nom 
+* occupation (métier)
+* date de décès
+
+
+**Membres du PCF (Parti Communiste français)
+
+* nom
+* date d'entrée dans le parti
+
+
+
+
