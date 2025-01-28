@@ -47,5 +47,13 @@
 * date d'entrée dans le parti
 
 
+**Résistants mineurs**
+
+* nom
+* date de naissance
+* date d'entrée dans la Résistance
+* âge (au moment de l'entrée)
+
+
 
 
