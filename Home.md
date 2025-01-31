@@ -14,4 +14,4 @@ Ce projet a pour but de quantifier et d'analyser les différentes groupes de ré
 
 [METTRE COMMENTAIRE MODELE CONCEPTUEL]
 
-[Données existantes sur DBpedia](https://github.com/evan909sch/Resistants-en-France/wiki/Explorer-DBpedia)
+[Explorer DBpedia](https://github.com/evan909sch/Resistants-en-France/wiki/Explorer-DBpedia)
