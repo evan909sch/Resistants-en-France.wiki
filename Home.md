@@ -1,4 +1,4 @@
-# **Les Résistants en France**
+# **Les Résistants en France durant la Seconde Guerre mondiale**
 
 **Phase exploratoire**
 
