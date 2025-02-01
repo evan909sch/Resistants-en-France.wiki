@@ -1,6 +1,6 @@
 Détails modèle conceptuel
 
 
-**Person**
+*Person*
 
 
