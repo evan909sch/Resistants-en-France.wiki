@@ -1,4 +1,4 @@
-**Personne**
+### Personne
 
 * nom
 * genre
@@ -8,19 +8,19 @@
 * religion
 
 
-**Occupation**
+### Occupation
 
 * nom
 * définition
 
 
-**Idéologie politique**
+### Idéologie politique
 
 * nom
 * idéologie (marxiste, communiste, socialiste, etc.)
 
 
-**Appartenance à une branche militaire**
+### Appartenance à une branche militaire
 
 * nom
 * branche (armée française, service de renseignement, etc.)
@@ -28,26 +28,26 @@
 * date d'entrée en service
 
 
-**Récompenses militaires**
+### Récompenses militaires
 
 * nom
 * type de récompense
 
 
-**Résistance juive (en France)**
+### Résistance juive (en France)
 
 * nom 
 * occupation (métier)
 * date de décès
 
 
-**Membres du PCF (Parti Communiste français)
+### Membres du PCF (Parti Communiste français)
 
 * nom
 * date d'entrée dans le parti
 
 
-**Résistants mineurs**
+### Résistants mineurs
 
 * nom
 * date de naissance
