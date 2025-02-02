@@ -1,6 +1,6 @@
 # **Les Résistants en France durant la Seconde Guerre mondiale**
 
-Ce projet a pour but de quantifier et d'analyser les différentes groupes de résistants en France durant la Seconde Guerre mondiale. Il va donc s'agir de repérer plusieurs facteurs ou caractéristiques afin d'expliquer et de ressortir quelques éléments clés qui ont marqué la période. 
+Ce projet a pour but de quantifier et d'analyser les différents groupes de résistants en France durant la Seconde Guerre mondiale. Il va donc s'agir de repérer plusieurs facteurs ou caractéristiques afin d'expliquer et de ressortir quelques éléments clés qui ont marqué la période. 
 
 **Phase exploratoire**
 
